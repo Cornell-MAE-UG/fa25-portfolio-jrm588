@@ -3,7 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection
 description: Fluid mechanics analysis of a Briggs & Stratton 550E lawn mower carburetor.
 technologies: Fluid Mechanics, Mechanical Dissection, Engineering Analysis
-image: assets/images/lawnmower.jpeg
+image: assets/images/fluids.jpeg
 ---
 
 This project focused on the mechanical dissection and fluid mechanics analysis of a Briggs & Stratton 550E lawn mower engine, with an emphasis on understanding the design and operation of its carburetor. Our team investigated how the Venturi geometry creates a pressure differential that enables passive fuel delivery into the incoming airflow. Using the continuity and Bernoulli equations, our analysis predicted that the airflow velocity increases by approximately 2.07 times at the Venturi throat.
