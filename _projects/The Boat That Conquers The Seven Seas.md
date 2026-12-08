@@ -4,7 +4,7 @@ title: Autonomous Boat Dynamics and Control
 description: Modeling and closed-loop heading control of an autonomous boat
 technologies: MATLAB, Simulink, Control Systems
 pdf: assets/AutoBoat-Final-Report.pdf
-image: assets/images/autoboat.jpg
+image: assets/images/autoboat.jpeg
 ---
 
 This project explores the dynamics and control of an autonomous boat based on Cornell AutoBoat's 2026 vessel, Scooby. Our team developed a mathematical model of the boat's yaw dynamics, estimated its physical parameters, analyzed its dynamic response, and designed a heading controller using MATLAB.
