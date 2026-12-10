@@ -435,28 +435,28 @@ The objective of introducing the fillet was to create a smoother geometric trans
 <figcaption>Figure 11. Equivalent stress distribution of the filleted design.</figcaption>
 </figure>
 
-### Comparison of Design Iterations
+### Evaluation of the Filleted Geometry
 
-| Result | System A: Unfilleted | System C: Filleted |
+| Performance Parameter | Redesigned Wrench | Filleted Wrench |
 |---|---:|---:|
-| Maximum tensile normal stress | 106.78 ksi | 145.96 ksi |
-| Minimum normal stress | -103.02 ksi | -150.93 ksi |
-| Maximum equivalent stress | 176.73 ksi | 180.69 ksi |
-| Maximum deformation | 1.1986 in | Not recorded |
+| Peak tensile normal stress | 106.78 ksi | 145.96 ksi |
+| Peak compressive normal stress | -103.02 ksi | -150.93 ksi |
+| Peak von Mises stress | 176.73 ksi | 180.69 ksi |
+| Maximum handle deflection | 1.1986 in | Not evaluated |
 
-The introduction of the 0.020-inch fillet did not demonstrate a reduction in the reported maximum stresses.
+Although the addition of a 0.020-inch fillet was intended to improve the stress distribution near the square drive, the simulation produced higher peak stresses than the redesigned geometry without the fillet.
 
-The increase in reported stress may be influenced by changes in the mesh, local geometry, or connection representation. A controlled mesh convergence study would be required to determine whether the difference represents a physical change in stress concentration.
+These results highlight the sensitivity of localized stresses to geometric transitions, mesh resolution, and the modeling of constraints. Additional mesh refinement would be necessary to determine the effectiveness of the fillet.
 
-For the scope of this project, System A was retained as the preliminary final design because it demonstrated the required deflection and produced lower reported peak stresses than System C.
+I selected the redesigned wrench without the fillet as my final proposed geometry because it achieved the desired handle deflection while exhibiting lower peak stresses than the filleted alternative.
 
-For a future design iteration, I would investigate increasing the cross-sectional area near the square drive while maintaining the existing flexible handle geometry. A gradual transition between these regions could potentially reduce localized stresses without substantially compromising measurement sensitivity.
+If I were to continue developing this wrench, I would focus on reinforcing the region surrounding the square drive while preserving the flexibility of the remaining handle. This would potentially improve structural performance without sacrificing measurement sensitivity.
 
-Neither FEM model establishes that the localized static, fracture, and fatigue requirements are satisfied.
+Although the redesigned wrench satisfies the deflection requirement and nominal analytical safety factors, further analysis is necessary to verify resistance to localized yielding, fracture, and fatigue.
 
 ## 9. Overall Design Performance
 
-| Performance Parameter | Original Design | Redesigned System A |
+| Performance Parameter | Original Wrench | Final Redesigned Wrench |
 |---|---:|---:|
 | Effective handle length | 16.00 in | 25.00 in (assumed) |
 | Material | M42 steel | AISI 4340 steel |
