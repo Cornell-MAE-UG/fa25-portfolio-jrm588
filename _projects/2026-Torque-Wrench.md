@@ -169,14 +169,14 @@ The analytical results indicate that the original design does not provide suffic
 The original geometry was analyzed in ANSYS Mechanical to evaluate the stress distribution and total deformation.
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/Orginal_Deformation_TorqueWrench%281%29.png" alt="Original torque wrench deformation">
+<img src="{{ site.baseurl }}/assets/images/Orginal_Deformation_TorqueWrench.png" alt="Original torque wrench deformation">
 <figcaption>Figure 1. Total deformation of the original torque wrench.</figcaption>
 </figure>
 
 The maximum deformation obtained from ANSYS was 0.46647 inches, which is below the required minimum deflection.
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/Original_NormalStress_TorqueWrench%281%29.png" alt="Original torque wrench normal stress">
+<img src="{{ site.baseurl }}/assets/images/Original_NormalStress_TorqueWrench.png" alt="Original torque wrench normal stress">
 <figcaption>Figure 2. Z-direction normal stress distribution of the original torque wrench.</figcaption>
 </figure>
 
@@ -237,17 +237,17 @@ Increasing the handle length was selected as the primary method of improving def
 ### Final CAD Geometry
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/NewTorqueWrench%281%29.png" alt="Redesigned torque wrench length">
+<img src="{{ site.baseurl }}/assets/images/NewTorqueWrench.png" alt="Redesigned torque wrench length">
 <figcaption>Figure 3. Illustrative CAD view showing the redesigned overall handle length of 26 inches.</figcaption>
 </figure>
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/New_TorqueWrench_2%281%29.png" alt="Redesigned torque wrench width">
+<img src="{{ site.baseurl }}/assets/images/New_TorqueWrench_2.png" alt="Redesigned torque wrench width">
 <figcaption>Figure 4. Redesigned handle width of 0.440 inches.</figcaption>
 </figure>
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/New_TorqueWrench_3%281%29.png" alt="Redesigned torque wrench thickness">
+<img src="{{ site.baseurl }}/assets/images/New_TorqueWrench_3.png" alt="Redesigned torque wrench thickness">
 <figcaption>Figure 5. Redesigned handle thickness of 0.500 inches.</figcaption>
 </figure>
 
@@ -361,7 +361,7 @@ A displacement constraint was applied at the square drive, and a transverse forc
 ### Normal Stress Distribution
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/ANSYS%20Normal%20Stress%20Beam%20Analysis%283%29.png" alt="Redesigned normal stress">
+<img src="{{ site.baseurl }}/assets/images/ANSYS%20Normal%20Stress%20Beam%20Analysis.png" alt="Redesigned normal stress">
 <figcaption>Figure 7. Z-direction normal stress distribution and stress probe near the square drive.</figcaption>
 </figure>
 
@@ -374,7 +374,7 @@ The agreement between these values supports the use of beam theory for prelimina
 ### Total Deformation
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/Ansys%20Total%20Deformation%20Beam%20Analysis%282%29.png" alt="Redesigned torque wrench total deformation">
+<img src="{{ site.baseurl }}/assets/images/Ansys%20Total%20Deformation%20Beam%20Analysis.png" alt="Redesigned torque wrench total deformation">
 <figcaption>Figure 8. Total deformation of the redesigned torque wrench.</figcaption>
 </figure>
 
@@ -390,7 +390,7 @@ Percentage increase = [(1.1986 - 0.46647)/0.46647] × 100<br>
 ### Equivalent Stress Distribution
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/ANSYS%20Equivalent%20Stress%20Beam%20Analysis%282%29.png" alt="Redesigned equivalent stress">
+<img src="{{ site.baseurl }}/assets/images/ANSYS%20Equivalent%20Stress%20Beam%20Analysis.png" alt="Redesigned equivalent stress">
 <figcaption>Figure 9. Equivalent von Mises stress concentration near the square drive.</figcaption>
 </figure>
 
@@ -426,12 +426,12 @@ To investigate whether the localized stress concentration could be reduced, a 0.
 The objective of introducing the fillet was to create a smoother geometric transition and potentially improve the local stress distribution.
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/Ansys%20Stress%20Analysis%20with%20Joint%20Hotspot%282%29.png" alt="Filleted torque wrench normal stress">
+<img src="{{ site.baseurl }}/assets/images/Ansys%20Stress%20Analysis%20with%20Joint%20Hotspot.png" alt="Filleted torque wrench normal stress">
 <figcaption>Figure 10. Normal stress distribution of the filleted design.</figcaption>
 </figure>
 
 <figure>
-<img src="{{ site.baseurl }}/assets/images/Equivalent%20Stress%20Analysis%20of%20Beam%20Joint%282%29.png" alt="Filleted torque wrench equivalent stress">
+<img src="{{ site.baseurl }}/assets/images/Equivalent%20Stress%20Analysis%20of%20Beam%20Joint.png" alt="Filleted torque wrench equivalent stress">
 <figcaption>Figure 11. Equivalent stress distribution of the filleted design.</figcaption>
 </figure>
 
